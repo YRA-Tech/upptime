@@ -4,17 +4,17 @@
     "url": "https://stage.yratech.com",
     "icon": "https://icons.duckduckgo.com/ip3/stage.yratech.com.ico",
     "slug": "yra-tech-stage",
-    "status": "down",
+    "status": "up",
     "uptime": "38.95%",
-    "uptimeDay": "96.50%",
-    "uptimeWeek": "99.50%",
+    "uptimeDay": "95.95%",
+    "uptimeWeek": "99.42%",
     "uptimeMonth": "87.34%",
     "uptimeYear": "52.49%",
-    "time": 1302,
-    "timeDay": 1375,
-    "timeWeek": 1066,
-    "timeMonth": 3917,
-    "timeYear": 1525,
+    "time": 1300,
+    "timeDay": 1190,
+    "timeWeek": 1010,
+    "timeMonth": 3848,
+    "timeYear": 1521,
     "dailyMinutesDown": {
       "2026-05-07": 1210,
       "2026-05-06": 1440,
@@ -204,7 +204,7 @@
       "2026-11-20": 838,
       "2026-11-19": 1440,
       "2026-11-18": 167,
-      "2026-11-28": 51
+      "2026-11-28": 59
     }
   },
   {
@@ -284,17 +284,17 @@
     "url": "https://stage.yratech.com/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/stage.yratech.com.ico",
     "slug": "yra-tech-stage-db-health",
-    "status": "down",
-    "uptime": "89.71%",
-    "uptimeDay": "89.41%",
-    "uptimeWeek": "98.49%",
+    "status": "up",
+    "uptime": "89.70%",
+    "uptimeDay": "88.86%",
+    "uptimeWeek": "98.41%",
     "uptimeMonth": "87.11%",
-    "uptimeYear": "89.71%",
-    "time": 1190,
-    "timeDay": 4032,
-    "timeWeek": 2429,
-    "timeMonth": 2970,
-    "timeYear": 1190,
+    "uptimeYear": "89.70%",
+    "time": 1184,
+    "timeDay": 3595,
+    "timeWeek": 2274,
+    "timeMonth": 2912,
+    "timeYear": 1184,
     "dailyMinutesDown": {
       "2026-08-08": 25,
       "2026-08-13": 50,
@@ -318,7 +318,7 @@
       "2026-11-20": 838,
       "2026-11-19": 1440,
       "2026-11-18": 166,
-      "2026-11-28": 153
+      "2026-11-28": 161
     }
   },
   {
@@ -369,7 +369,7 @@
     "timeMonth": 203,
     "timeYear": 230,
     "dailyMinutesDown": {
-      "2026-11-28": 1197,
+      "2026-11-28": 1205,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -432,7 +432,7 @@
     "timeMonth": 220,
     "timeYear": 210,
     "dailyMinutesDown": {
-      "2026-11-28": 1197,
+      "2026-11-28": 1205,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
