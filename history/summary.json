@@ -8,7 +8,7 @@
     "uptime": "38.94%",
     "uptimeDay": "96.56%",
     "uptimeWeek": "99.51%",
-    "uptimeMonth": "87.15%",
+    "uptimeMonth": "87.25%",
     "uptimeYear": "52.48%",
     "time": 1296,
     "timeDay": 709,
@@ -284,17 +284,17 @@
     "url": "https://stage.yratech.com/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/stage.yratech.com.ico",
     "slug": "yra-tech-stage-db-health",
-    "status": "up",
+    "status": "down",
     "uptime": "89.73%",
-    "uptimeDay": "92.29%",
-    "uptimeWeek": "98.90%",
-    "uptimeMonth": "87.02%",
+    "uptimeDay": "92.25%",
+    "uptimeWeek": "98.89%",
+    "uptimeMonth": "87.11%",
     "uptimeYear": "89.73%",
-    "time": 1197,
-    "timeDay": 4589,
-    "timeWeek": 2606,
-    "timeMonth": 3029,
-    "timeYear": 1197,
+    "time": 1190,
+    "timeDay": 4032,
+    "timeWeek": 2429,
+    "timeMonth": 2970,
+    "timeYear": 1190,
     "dailyMinutesDown": {
       "2026-08-08": 25,
       "2026-08-13": 50,
@@ -318,7 +318,7 @@
       "2026-11-20": 838,
       "2026-11-19": 1440,
       "2026-11-18": 166,
-      "2026-11-28": 112
+      "2026-11-28": 113
     }
   },
   {
@@ -369,7 +369,7 @@
     "timeMonth": 203,
     "timeYear": 230,
     "dailyMinutesDown": {
-      "2026-11-28": 1113,
+      "2026-11-28": 1156,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -432,7 +432,7 @@
     "timeMonth": 220,
     "timeYear": 210,
     "dailyMinutesDown": {
-      "2026-11-28": 1113,
+      "2026-11-28": 1156,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
