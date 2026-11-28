@@ -1,7 +1,7 @@
 url: https://stage.yratech.com
-status: up
-code: 200
-responseTime: 1310
-lastUpdated: 2026-11-27T23:06:04.268Z
+status: down
+code: 502
+responseTime: 88
+lastUpdated: 2026-11-28T17:42:37.924Z
 startTime: 2025-07-11T12:55:09.143Z
 generator: Upptime <https://github.com/upptime/upptime>
