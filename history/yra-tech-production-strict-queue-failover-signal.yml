@@ -1,7 +1,7 @@
 url: https://yratech.com/api/health?strict=1
-status: down
-code: 503
-responseTime: 318
-lastUpdated: 2026-12-27T11:03:02.541Z
+status: up
+code: 200
+responseTime: 46
+lastUpdated: 2026-12-27T11:20:52.019Z
 startTime: 2026-09-01T00:02:38.058Z
 generator: Upptime <https://github.com/upptime/upptime>
