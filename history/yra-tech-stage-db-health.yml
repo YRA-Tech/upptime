@@ -1,7 +1,7 @@
 url: https://stage.yratech.com/api/health
-status: up
-code: 200
-responseTime: 92
-lastUpdated: 2026-12-26T23:05:19.881Z
+status: down
+code: 522
+responseTime: 19577
+lastUpdated: 2026-12-27T02:16:34.181Z
 startTime: 2026-07-22T23:17:06.564Z
 generator: Upptime <https://github.com/upptime/upptime>
