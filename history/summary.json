@@ -4,17 +4,17 @@
     "url": "https://stage.yratech.com",
     "icon": "https://icons.duckduckgo.com/ip3/stage.yratech.com.ico",
     "slug": "yra-tech-stage",
-    "status": "up",
+    "status": "down",
     "uptime": "42.30%",
-    "uptimeDay": "81.59%",
-    "uptimeWeek": "92.96%",
-    "uptimeMonth": "97.50%",
+    "uptimeDay": "81.50%",
+    "uptimeWeek": "92.95%",
+    "uptimeMonth": "97.49%",
     "uptimeYear": "60.70%",
-    "time": 1521,
-    "timeDay": 8447,
-    "timeWeek": 5248,
-    "timeMonth": 2877,
-    "timeYear": 1764,
+    "time": 1566,
+    "timeDay": 11260,
+    "timeWeek": 6280,
+    "timeMonth": 3172,
+    "timeYear": 1821,
     "dailyMinutesDown": {
       "2026-05-07": 1210,
       "2026-05-06": 1440,
@@ -178,7 +178,7 @@
       "2026-12-09": 289,
       "2026-12-16": 48,
       "2026-12-27": 444,
-      "2026-12-29": 265
+      "2026-12-29": 266
     }
   },
   {
@@ -226,9 +226,9 @@
     "slug": "yra-tech-production-strict-queue-failover-signal",
     "status": "down",
     "uptime": "88.54%",
-    "uptimeDay": "50.18%",
-    "uptimeWeek": "86.05%",
-    "uptimeMonth": "96.79%",
+    "uptimeDay": "49.71%",
+    "uptimeWeek": "85.98%",
+    "uptimeMonth": "96.77%",
     "uptimeYear": "88.54%",
     "time": 211,
     "timeDay": 353,
@@ -253,7 +253,7 @@
       "2026-10-16": 121,
       "2026-12-27": 616,
       "2026-12-26": 74,
-      "2026-12-29": 717
+      "2026-12-29": 724
     }
   },
   {
@@ -340,11 +340,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/academy.yratech.com.ico",
     "slug": "yra-academy",
     "status": "up",
-    "uptime": "32.30%",
+    "uptime": "32.31%",
     "uptimeDay": "81.68%",
     "uptimeWeek": "92.92%",
-    "uptimeMonth": "73.99%",
-    "uptimeYear": "32.30%",
+    "uptimeMonth": "74.01%",
+    "uptimeYear": "32.31%",
     "time": 2153,
     "timeDay": 21801,
     "timeWeek": 8099,
@@ -426,7 +426,7 @@
     "timeMonth": 186,
     "timeYear": 202,
     "dailyMinutesDown": {
-      "2026-12-29": 774,
+      "2026-12-29": 781,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
