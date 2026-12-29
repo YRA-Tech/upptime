@@ -4,17 +4,17 @@
     "url": "https://stage.yratech.com",
     "icon": "https://icons.duckduckgo.com/ip3/stage.yratech.com.ico",
     "slug": "yra-tech-stage",
-    "status": "down",
+    "status": "up",
     "uptime": "42.34%",
-    "uptimeDay": "81.48%",
-    "uptimeWeek": "92.94%",
-    "uptimeMonth": "97.49%",
+    "uptimeDay": "81.23%",
+    "uptimeWeek": "92.91%",
+    "uptimeMonth": "97.48%",
     "uptimeYear": "60.80%",
-    "time": 1650,
-    "timeDay": 10641,
-    "timeWeek": 7112,
-    "timeMonth": 3621,
-    "timeYear": 1924,
+    "time": 1647,
+    "timeDay": 9516,
+    "timeWeek": 6765,
+    "timeMonth": 3571,
+    "timeYear": 1920,
     "dailyMinutesDown": {
       "2026-05-07": 1210,
       "2026-05-06": 1440,
@@ -178,7 +178,7 @@
       "2026-12-09": 289,
       "2026-12-16": 48,
       "2026-12-27": 444,
-      "2026-12-29": 267
+      "2026-12-29": 270
     }
   },
   {
@@ -226,9 +226,9 @@
     "slug": "yra-tech-production-strict-queue-failover-signal",
     "status": "down",
     "uptime": "88.25%",
-    "uptimeDay": "10.62%",
-    "uptimeWeek": "80.40%",
-    "uptimeMonth": "95.49%",
+    "uptimeDay": "10.34%",
+    "uptimeWeek": "80.36%",
+    "uptimeMonth": "95.48%",
     "uptimeYear": "88.25%",
     "time": 211,
     "timeDay": 353,
@@ -253,7 +253,7 @@
       "2026-10-16": 121,
       "2026-12-27": 616,
       "2026-12-26": 74,
-      "2026-12-29": 1287
+      "2026-12-29": 1291
     }
   },
   {
@@ -261,17 +261,17 @@
     "url": "https://stage.yratech.com/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/stage.yratech.com.ico",
     "slug": "yra-tech-stage-db-health",
-    "status": "down",
-    "uptime": "91.24%",
-    "uptimeDay": "81.63%",
-    "uptimeWeek": "92.86%",
-    "uptimeMonth": "97.53%",
-    "uptimeYear": "91.24%",
-    "time": 1805,
-    "timeDay": 14840,
-    "timeWeek": 6719,
-    "timeMonth": 3990,
-    "timeYear": 1805,
+    "status": "up",
+    "uptime": "91.23%",
+    "uptimeDay": "81.37%",
+    "uptimeWeek": "92.82%",
+    "uptimeMonth": "97.52%",
+    "uptimeYear": "91.23%",
+    "time": 1798,
+    "timeDay": 11929,
+    "timeWeek": 6225,
+    "timeMonth": 3914,
+    "timeYear": 1798,
     "dailyMinutesDown": {
       "2026-08-08": 25,
       "2026-08-13": 50,
@@ -300,7 +300,7 @@
       "2026-12-09": 287,
       "2026-12-16": 24,
       "2026-12-27": 455,
-      "2026-12-29": 264
+      "2026-12-29": 268
     }
   },
   {
@@ -343,7 +343,7 @@
     "uptime": "32.65%",
     "uptimeDay": "81.68%",
     "uptimeWeek": "92.92%",
-    "uptimeMonth": "75.29%",
+    "uptimeMonth": "75.30%",
     "uptimeYear": "32.65%",
     "time": 2153,
     "timeDay": 21801,
@@ -426,7 +426,7 @@
     "timeMonth": 186,
     "timeYear": 202,
     "dailyMinutesDown": {
-      "2026-12-29": 1344,
+      "2026-12-29": 1348,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
