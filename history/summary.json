@@ -4,17 +4,17 @@
     "url": "https://stage.yratech.com",
     "icon": "https://icons.duckduckgo.com/ip3/stage.yratech.com.ico",
     "slug": "yra-tech-stage",
-    "status": "down",
+    "status": "up",
     "uptime": "42.33%",
-    "uptimeDay": "81.56%",
-    "uptimeWeek": "92.96%",
-    "uptimeMonth": "97.49%",
+    "uptimeDay": "81.21%",
+    "uptimeWeek": "92.91%",
+    "uptimeMonth": "97.48%",
     "uptimeYear": "60.77%",
-    "time": 1609,
-    "timeDay": 10898,
-    "timeWeek": 6767,
-    "timeMonth": 3409,
-    "timeYear": 1874,
+    "time": 1606,
+    "timeDay": 9405,
+    "timeWeek": 6395,
+    "timeMonth": 3360,
+    "timeYear": 1870,
     "dailyMinutesDown": {
       "2026-05-07": 1210,
       "2026-05-06": 1440,
@@ -178,7 +178,7 @@
       "2026-12-09": 289,
       "2026-12-16": 48,
       "2026-12-27": 444,
-      "2026-12-29": 266
+      "2026-12-29": 271
     }
   },
   {
@@ -226,9 +226,9 @@
     "slug": "yra-tech-production-strict-queue-failover-signal",
     "status": "down",
     "uptime": "88.34%",
-    "uptimeDay": "23.53%",
-    "uptimeWeek": "82.24%",
-    "uptimeMonth": "95.91%",
+    "uptimeDay": "23.15%",
+    "uptimeWeek": "82.19%",
+    "uptimeMonth": "95.90%",
     "uptimeYear": "88.34%",
     "time": 211,
     "timeDay": 353,
@@ -253,7 +253,7 @@
       "2026-10-16": 121,
       "2026-12-27": 616,
       "2026-12-26": 74,
-      "2026-12-29": 1101
+      "2026-12-29": 1107
     }
   },
   {
@@ -343,7 +343,7 @@
     "uptime": "32.54%",
     "uptimeDay": "81.68%",
     "uptimeWeek": "92.92%",
-    "uptimeMonth": "74.87%",
+    "uptimeMonth": "74.88%",
     "uptimeYear": "32.54%",
     "time": 2153,
     "timeDay": 21801,
@@ -426,7 +426,7 @@
     "timeMonth": 186,
     "timeYear": 202,
     "dailyMinutesDown": {
-      "2026-12-29": 1158,
+      "2026-12-29": 1164,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
